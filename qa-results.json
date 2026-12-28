@@ -1,0 +1,168 @@
+{
+  "generatedAt": "2026-12-28T21:07:06.433Z",
+  "passed": 32,
+  "failed": 0,
+  "results": [
+    {
+      "name": "App boots to the empty dashboard",
+      "ok": true,
+      "detail": "empty state rendered"
+    },
+    {
+      "name": "CSP meta tag is present and blocks external connections",
+      "ok": true,
+      "detail": "default-src 'self'; img-src 'self' blob: data:; …"
+    },
+    {
+      "name": "Create a project from the dashboard",
+      "ok": true,
+      "detail": "project view opened"
+    },
+    {
+      "name": "Add three claims",
+      "ok": true,
+      "detail": "3 claims listed"
+    },
+    {
+      "name": "A claim with no evidence is flagged Missing proof",
+      "ok": true,
+      "detail": "Missing proof badge + gap"
+    },
+    {
+      "name": "A claim stating a number is flagged for a missing test report",
+      "ok": true,
+      "detail": "metric gap raised"
+    },
+    {
+      "name": "Attach a screenshot to the first claim",
+      "ok": true,
+      "detail": "claim 1 is Proven"
+    },
+    {
+      "name": "A test-report link clears the metric gap",
+      "ok": true,
+      "detail": "metric gap cleared"
+    },
+    {
+      "name": "\"Mark all checked\" records the author check",
+      "ok": true,
+      "detail": "no gaps left on claim 1"
+    },
+    {
+      "name": "A note-only claim is flagged as Thin proof",
+      "ok": true,
+      "detail": "Thin proof badge + note gap"
+    },
+    {
+      "name": "An unsupported file type is refused with a readable error",
+      "ok": true,
+      "detail": "bad.exe is application/x-msdownload. Accepted: PNG, JPG, Web…"
+    },
+    {
+      "name": "Readiness score reflects proven / thin / missing",
+      "ok": true,
+      "detail": "50/100 · 1 proven1 thin1 missing3 claims"
+    },
+    {
+      "name": "Report preview renders the Markdown that will be exported",
+      "ok": true,
+      "detail": "1830 chars"
+    },
+    {
+      "name": "Markdown export downloads a real file",
+      "ok": true,
+      "detail": "proofpack-orbit-notes-2026-12-29.md"
+    },
+    {
+      "name": "ZIP export contains report, manifest, README and the evidence file",
+      "ok": true,
+      "detail": "5 entries"
+    },
+    {
+      "name": "ZIP hashes match the bytes actually inside the ZIP",
+      "ok": true,
+      "detail": "sha256 c028950abe11… verified"
+    },
+    {
+      "name": "Data survives a reload (IndexedDB)",
+      "ok": true,
+      "detail": "3 claims restored"
+    },
+    {
+      "name": "Manifest is served and installable",
+      "ok": true,
+      "detail": "3 icons, standalone"
+    },
+    {
+      "name": "Service worker registers and takes control",
+      "ok": true,
+      "detail": "scope http://127.0.0.1:4319/, controller true"
+    },
+    {
+      "name": "App still opens with the network switched off",
+      "ok": true,
+      "detail": "rendered offline from cache"
+    },
+    {
+      "name": "Mobile layout has no horizontal overflow",
+      "ok": true,
+      "detail": "390px / 390px"
+    },
+    {
+      "name": "Mobile dashboard has no horizontal overflow",
+      "ok": true,
+      "detail": "390px / 390px"
+    },
+    {
+      "name": "Accessibility: dashboard",
+      "ok": true,
+      "detail": "no WCAG A/AA violations"
+    },
+    {
+      "name": "Accessibility: project view",
+      "ok": true,
+      "detail": "no WCAG A/AA violations"
+    },
+    {
+      "name": "Keyboard: skip link and first control are focusable",
+      "ok": true,
+      "detail": "first stop \"Skip to content\", second \"ProofPack\""
+    },
+    {
+      "name": "No request leaves the origin during the whole session",
+      "ok": true,
+      "detail": "74 requests, all same-origin"
+    },
+    {
+      "name": "Backup export produces a restorable JSON file",
+      "ok": true,
+      "detail": "1 project, 1 file"
+    },
+    {
+      "name": "Importing a non-backup file fails with a clear message",
+      "ok": true,
+      "detail": "That JSON is not a ProofPack backup, or its version, records or embedd…"
+    },
+    {
+      "name": "Backup restore creates a separate copy with identical evidence bytes",
+      "ok": true,
+      "detail": "2 distinct projects, matching SHA-256, original unchanged"
+    },
+    {
+      "name": "Backup URLs and invalid nested records are rejected without writes or requests",
+      "ok": true,
+      "detail": "invalid input rejected, no data changed, no request"
+    },
+    {
+      "name": "Unknown project id shows a real not-found state",
+      "ok": true,
+      "detail": "That project is not on this device"
+    },
+    {
+      "name": "No uncaught console errors during the run",
+      "ok": true,
+      "detail": "clean console"
+    }
+  ],
+  "consoleErrors": []
+}

@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.qa-downloads/
+*.log
+.DS_Store
+*.tsbuildinfo
+
+.qa-home/
+.qa-npm-cache/
