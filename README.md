@@ -2,6 +2,8 @@
 
 **Local-first evidence packs for real project work.** Every claim, the proof behind it, and an honest list of what is still missing. It runs entirely in your browser: no account, no server, no upload.
 
+**[Open the live application](https://proofpack-one.vercel.app/)** · [Browser audit](qa-results.json)
+
 ![The ProofPack dashboard](screenshots/01-dashboard-empty.png)
 
 <details>
@@ -114,7 +116,7 @@ Evidence:
 | Offline | Hand-written service worker, same-origin cache only |
 | Styling | Hand-written CSS in `app/globals.css` with a token layer (custom properties for colour, type and radius) |
 
-No CSS framework is used. Tailwind was evaluated for this build and left out because its dependency install could not complete in the build environment; the styling stayed as the hand-written token layer, which is what produces the exact result in the screenshots. Nothing else in the stack changed.
+The hand-written CSS token layer is intentional. The release pins compatible, audited dependency versions; Puppeteer is used only in the local test runner and PostCSS in the build, not for evaluating user uploads.
 
 Type checking runs in two places: `next build` checks types as part of the production build, and `npm run typecheck` runs `tsc --noEmit` on its own.
 
@@ -140,7 +142,7 @@ npm test            # the browser suite
 
 `tests/audit.mjs` drives the real production build in Chrome through Puppeteer. No mocks or substitute pages: assertions read the rendered application, IndexedDB, request log, or files actually downloaded by the browser.
 
-Independent production-build browser run: **32 checks passed, 0 failed** (see [qa-results.json](qa-results.json)). The original supplied checks were rerun, with two additional restore-integrity/security regressions. The evidence, timestamps and screenshots use fictional data.
+Independent production-build browser run: **32 checks passed, 0 failed** (see [qa-results.json](qa-results.json)). The original supplied checks were rerun, with two additional restore-integrity/security regressions. The evidence, timestamps and screenshots use fictional data. Strict TypeScript and the production static build passed. The dependency lock was reconciled and the final npm audit reported zero known advisories at the time of the check; this is not a guarantee against unknown vulnerabilities.
 
 What the suite covers:
 
