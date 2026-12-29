@@ -4,16 +4,32 @@
 
 **[Open the live application](https://proofpack-one.vercel.app/)** · [Browser audit](qa-results.json)
 
-![The ProofPack dashboard](screenshots/01-dashboard-empty.png)
+## App preview
 
-<details>
-<summary>Project workspace and mobile previews</summary>
+![ProofPack project workspace with evidence, readiness and missing-proof audit](screenshots/07-desktop-preview.png)
 
-![The project workspace showing fictional evidence](screenshots/07-desktop-preview.png)
+*An actual screenshot of the fictional sample project.*
 
-<img src="screenshots/08-mobile-preview.png" width="390" alt="Mobile project workspace, with readiness and missing-proof badges" />
+| Desktop dashboard | Mobile review |
+| --- | --- |
+| ![ProofPack dashboard](screenshots/01-dashboard-empty.png) | <img src="screenshots/08-mobile-preview.png" width="320" alt="Mobile project workspace, with readiness and missing-proof badges" /> |
 
-</details>
+## Who it is for
+
+| Audience | What to do with ProofPack |
+| --- | --- |
+| Students and job applicants | Assemble evidence-backed claims for internships, applications and portfolio reviews. |
+| Hackathon teams and indie builders | Package runnable links, screenshots, test reports and limitations for a judge or reviewer. |
+| Engineers preparing a handoff | Identify missing artifacts before sharing a project's results. |
+
+## Try a complete workflow
+
+1. Open the live app and load the fictional demo, or create your own project.
+2. Record a specific project claim and attach the screenshot, result file or reference that supports it.
+3. Review the audit flags, manually check the evidence, and fix any unsupported claim.
+4. Export the Markdown or ZIP evidence pack, including recorded gaps and hashes, then save a JSON backup if you need to move devices.
+
+The audit is a review aid, not an external certification of the claims.
 
 ---
 
